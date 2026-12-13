@@ -31,7 +31,8 @@ Dibuat dengan Python 3.11.
 python -m venv .venv
 .venv\Scripts\activate        # Windows (Linux/macOS: source .venv/bin/activate)
 pip install -r requirements.txt
-jupyter notebook skripsi_deteksi_kemiripan_wajah.ipynb
+python -m ipykernel install --user --name skripsi-wajah --display-name "Python (skripsi-wajah)"
+jupyter lab skripsi_deteksi_kemiripan_wajah.ipynb
 ```
 
 ## Dataset

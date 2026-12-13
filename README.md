@@ -12,6 +12,8 @@ Threshold ditentukan dari data LFW train, lalu diuji pada LFW test dan dataset p
 
 ## Hasil
 
+> Angka di bawah dihasilkan **sebelum** pemilihan wajah diubah menjadi `center_weighted_size`. Jalankan ulang notebook untuk memperbaruinya.
+
 | Data | Pasangan | Threshold | Accuracy | F1 | AUC | EER | FAR | FRR |
 |---|---|---|---|---|---|---|---|---|
 | LFW train | 300 | 0,3925 | 97,67% | 0,976 | 0,981 | 2,33% | 0,00% | 4,67% |
@@ -34,6 +36,15 @@ pip install -r requirements.txt
 python -m ipykernel install --user --name skripsi-wajah --display-name "Python (skripsi-wajah)"
 jupyter lab skripsi_deteksi_kemiripan_wajah.ipynb
 ```
+
+## Aplikasi Demo (Streamlit)
+
+```bash
+streamlit run app.py
+```
+
+Aplikasi terbuka di browser pada `http://localhost:8501`. Fiturnya verifikasi 1:1 dan verifikasi identitas
+terhadap `dataset_primer/`. Threshold dibaca dari `hasil/konfigurasi.json` yang dibuat notebook.
 
 ## Dataset
 Dataset tidak disertakan di repository ini.

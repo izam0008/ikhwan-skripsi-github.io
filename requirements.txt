@@ -10,3 +10,4 @@ tqdm
 jupyterlab
 ipykernel
 ipywidgets
+streamlit

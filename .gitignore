@@ -1,0 +1,24 @@
+# Data wajah dan dataset (jangan pernah di-commit)
+dataset_primer/
+dataset_lfw/
+
+# Hasil eksekusi (berisi skor, path foto, dan gambar demo)
+hasil/
+
+# Foto
+*.jpg
+*.jpeg
+*.bmp
+*.webp
+*.png
+
+# Bobot model
+*.pt
+*.pth
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

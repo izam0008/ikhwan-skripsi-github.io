@@ -1,0 +1,10 @@
+torch==2.2.2
+facenet-pytorch
+numpy<2
+pandas
+matplotlib
+Pillow
+scikit-learn
+tqdm
+ipywidgets
+jupyter
